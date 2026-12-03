@@ -83,7 +83,6 @@
 
   var barra = $('#barra');
   var progreso = $('#progreso');
-  var hero = $('.hero'), heroContenido = $('.hero__contenido'), heroVideo = $('.hero__video-fondo');
   var sinMovimiento = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var scrollPendiente = false;
 
@@ -94,13 +93,6 @@
 
     var recorrido = document.documentElement.scrollHeight - window.innerHeight;
     if (progreso) progreso.style.transform = 'scaleX(' + (recorrido > 0 ? Math.min(1, y / recorrido) : 0) + ')';
-
-    // Parallax de la portada: el texto sube y se desvanece, el video se acerca
-    if (sinMovimiento || !hero || !heroContenido) return;
-    var p = Math.min(1, y / hero.offsetHeight);
-    heroContenido.style.transform = 'translate3d(0,' + (y * 0.35).toFixed(1) + 'px,0)';
-    heroContenido.style.opacity = Math.max(0, 1 - p * 1.2).toFixed(3);
-    if (heroVideo) heroVideo.style.transform = 'scale(' + (1 + p * 0.12).toFixed(4) + ')';
   }
   window.addEventListener('scroll', function () {
     if (scrollPendiente) return;

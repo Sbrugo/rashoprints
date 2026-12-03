@@ -8,10 +8,10 @@
     </title>
     <meta
       name="description"
-      content="Impresión 3D personalizada en Buenos Aires: llaveros con tu logo, piezas a medida y prototipos en PLA y PETG. Subí tu idea o archivo STL y cotizá por WhatsApp. Retiro en Núñez o envío por moto."
+      content="Impresión 3D personalizada en Buenos Aires: llaveros con tu logo, piezas a medida, prototipos y maquetas en PLA y PETG. Subí tu idea o archivo STL y cotizá por WhatsApp. Retiro en Núñez o envío por moto."
     />
     <meta name="robots" content="index, follow" />
-    <meta name="theme-color" content="#0a0a0b" />
+    <meta name="theme-color" content="#eee2cb" />
 
     <!-- DIRECCIÓN DE LA WEB: si la publicás en otra dirección, reemplazá
        "https://www.rashoprints.com/" en este archivo, en robots.txt y en sitemap.xml -->
@@ -30,7 +30,7 @@
     />
     <meta
       property="og:description"
-      content="Llaveros personalizados, piezas a medida y prototipos en PLA y PETG. Cotizá por WhatsApp."
+      content="Llaveros personalizados, piezas a medida, prototipos y maquetas en PLA y PETG. Cotizá por WhatsApp."
     />
     <meta property="og:url" content="https://www.rashoprints.com/" />
     <meta
@@ -54,7 +54,7 @@
             "@type": "LocalBusiness",
             "@id": "https://www.rashoprints.com/#negocio",
             "name": "Rasho Prints",
-            "description": "Impresión 3D y fabricación personalizada en Buenos Aires: llaveros personalizados, piezas a medida y prototipos en PLA y PETG.",
+            "description": "Impresión 3D y fabricación personalizada en Buenos Aires: llaveros personalizados, piezas a medida, prototipos y maquetas en PLA y PETG.",
             "url": "https://www.rashoprints.com/",
             "image": "https://www.rashoprints.com/img/sitio/compartir.png",
             "logo": "https://www.rashoprints.com/img/sitio/apple-touch-icon.png",
@@ -72,6 +72,7 @@
               "Impresión 3D",
               "Llaveros personalizados",
               "Prototipado",
+              "Maquetas",
               "PLA",
               "PETG",
               "Archivos STL"
@@ -136,7 +137,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=IBM+Plex+Mono:wght@500&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="css/estilos.css" />
@@ -158,6 +159,7 @@
         </a>
 
         <nav class="menu" id="menu" aria-label="Principal">
+          <a href="#inicio">Inicio</a>
           <a href="servicios.html">Servicios</a>
           <a href="como-funciona.html">Cómo funciona</a>
           <a href="impresion-personalizada.html">Impresión personalizada</a>
@@ -186,42 +188,32 @@
     <main id="principal">
       <!-- ============ 2. PORTADA ============ -->
       <section
-        class="hero hero--fondo-video"
+        class="hero seccion--oscura"
         id="inicio"
         aria-labelledby="hero-titulo"
       >
-        <div class="hero__video-fondo" aria-hidden="true">
-          <video
-            autoplay
-            loop
-            muted
-            playsinline
-            preload="auto"
-            poster="img/sitio/portada.svg"
-          >
-            <source src="img/sitio/impresora-3d.webm" type="video/webm" />
-          </video>
-          <div class="hero__velo"></div>
-        </div>
         <div class="contenedor hero__contenido">
           <div class="hero__texto">
-            <p class="etiqueta">
-              <span class="punto"></span> Impresión 3D · Buenos Aires
-            </p>
+            <p class="seccion__numero mono">Impresión 3D · Buenos Aires</p>
             <h1 id="hero-titulo">
               Mandanos tu idea.<br /><span class="tenue"
                 >La imprimimos en <em class="resalte">3D.</em></span
               >
             </h1>
             <p class="hero__bajada">
-              Llaveros con tu logo, piezas a medida y prototipos en PLA y PETG. Si no
-              tenés el modelo 3D, lo diseñamos a partir de una foto o un boceto.
+              Llaveros con tu logo, piezas a medida, prototipos y maquetas en
+              PLA y PETG. Si no tenés el modelo 3D, lo diseñamos a partir de una
+              foto o un boceto.
             </p>
             <div class="hero__botones">
-              <a href="impresion-personalizada.html?modo=idea#formSTL" class="boton boton--lleno"
+              <a
+                href="impresion-personalizada.html?modo=idea#formSTL"
+                class="boton boton--lleno"
                 >Subí la imagen de tu idea</a
               >
-              <a href="impresion-personalizada.html?modo=stl#formSTL" class="boton boton--borde"
+              <a
+                href="impresion-personalizada.html?modo=stl#formSTL"
+                class="boton boton--borde"
                 >Cotizar mi archivo 3D</a
               >
             </div>
@@ -240,33 +232,70 @@
               </div>
             </dl>
           </div>
+          <figure class="hero__imagen">
+            <div class="hero__video-fondo" aria-hidden="true">
+              <video
+                autoplay
+                loop
+                muted
+                playsinline
+                preload="auto"
+                poster="img/sitio/portada.svg"
+              >
+                <source src="img/sitio/impresora-3d.webm" type="video/webm" />
+              </video>
+            </div>
+          </figure>
         </div>
       </section>
 
       <!-- ============ RESUMEN: SERVICIOS ============ -->
-      <section class="seccion seccion--oscura seccion--rapida" id="resumen-servicios" aria-labelledby="r-servicios">
+      <section
+        class="seccion seccion--oscura seccion--rapida"
+        id="resumen-servicios"
+        aria-labelledby="r-servicios"
+      >
         <div class="contenedor rapido">
           <div class="seccion__cabecera">
             <p class="seccion__numero mono">01 · Servicios</p>
-            <h2 id="r-servicios">Qué <em class="resalte">hacemos.</em></h2>
+            <h2 id="r-servicios">Qué hacemos.</h2>
           </div>
           <div class="rapido__contenido">
             <ul class="rapido__lista">
-              <li><strong>Llaveros personalizados</strong><span>Con tu logo o tu diseño.</span></li>
-              <li><strong>Piezas a medida</strong><span>A partir de tu archivo 3D.</span></li>
-              <li><strong>Prototipos</strong><span>Desde un boceto o una foto.</span></li>
+              <li>
+                <strong>Llaveros personalizados</strong
+                ><span>Con tu logo o tu diseño.</span>
+              </li>
+              <li>
+                <strong>Piezas a medida</strong
+                ><span>A partir de tu archivo 3D.</span>
+              </li>
+              <li>
+                <strong>Prototipos</strong
+                ><span>Desde un boceto o una foto.</span>
+              </li>
+              <li>
+                <strong>Maquetas</strong
+                ><span>Para Arquitectura o cualquier carrera.</span>
+              </li>
             </ul>
-            <a class="boton boton--borde" href="servicios.html">Ver servicios</a>
+            <a class="boton boton--borde" href="servicios.html"
+              >Ver servicios</a
+            >
           </div>
         </div>
       </section>
 
       <!-- ============ RESUMEN: CÓMO FUNCIONA ============ -->
-      <section class="seccion seccion--clara seccion--rapida" id="resumen-como" aria-labelledby="r-como">
+      <section
+        class="seccion seccion--clara seccion--rapida"
+        id="resumen-como"
+        aria-labelledby="r-como"
+      >
         <div class="contenedor rapido">
           <div class="seccion__cabecera">
             <p class="seccion__numero mono">02 · Cómo funciona</p>
-            <h2 id="r-como">Cuatro <em class="resalte">pasos.</em></h2>
+            <h2 id="r-como">Cuatro pasos.</h2>
             <p class="seccion__bajada">
               Somos estudiantes de Diseño Industrial de la Universidad de
               Palermo.
@@ -274,30 +303,56 @@
           </div>
           <div class="rapido__contenido">
             <ol class="rapido__lista">
-              <li><span class="paso__num mono">01</span><strong>Mostranos tu idea</strong></li>
-              <li><span class="paso__num mono">02</span><strong>Completá los detalles</strong></li>
-              <li><span class="paso__num mono">03</span><strong>Envialo por WhatsApp</strong></li>
-              <li><span class="paso__num mono">04</span><strong>Cotizamos y coordinamos</strong></li>
+              <li>
+                <span class="paso__num mono">01</span
+                ><strong>Mostranos tu idea</strong>
+              </li>
+              <li>
+                <span class="paso__num mono">02</span
+                ><strong>Completá los detalles</strong>
+              </li>
+              <li>
+                <span class="paso__num mono">03</span
+                ><strong>Envialo por WhatsApp</strong>
+              </li>
+              <li>
+                <span class="paso__num mono">04</span
+                ><strong>Cotizamos y coordinamos</strong>
+              </li>
             </ol>
-            <a class="boton boton--borde" href="como-funciona.html">Ver cómo funciona</a>
+            <a class="boton boton--borde" href="como-funciona.html"
+              >Ver cómo funciona</a
+            >
           </div>
         </div>
       </section>
 
       <!-- ============ RESUMEN: IMPRESIÓN PERSONALIZADA ============ -->
-      <section class="seccion seccion--oscura seccion--rapida" id="resumen-impresion" aria-labelledby="r-impresion">
+      <section
+        class="seccion seccion--oscura seccion--rapida"
+        id="resumen-impresion"
+        aria-labelledby="r-impresion"
+      >
         <div class="contenedor rapido">
           <div class="seccion__cabecera">
             <p class="seccion__numero mono">03 · Impresión personalizada</p>
-            <h2 id="r-impresion">Tu archivo <em class="resalte">o tu idea.</em></h2>
+            <h2 id="r-impresion">Tu archivo o tu idea.</h2>
           </div>
           <div class="rapido__contenido">
             <ul class="rapido__lista">
-              <li><strong>Con archivo</strong><span>STL, OBJ, 3MF o STEP, hasta 25 MB.</span></li>
-              <li><strong>Sin archivo</strong><span>Mandanos una foto o un boceto y la diseñamos.</span></li>
+              <li>
+                <strong>Con archivo</strong
+                ><span>STL, OBJ, 3MF o STEP, hasta 25 MB.</span>
+              </li>
+              <li>
+                <strong>Sin archivo</strong
+                ><span>Mandanos una foto o un boceto y la diseñamos.</span>
+              </li>
               <li><strong>Materiales</strong><span>PLA y PETG.</span></li>
             </ul>
-            <a class="boton boton--lleno" href="impresion-personalizada.html">Empezar mi pedido</a>
+            <a class="boton boton--lleno" href="impresion-personalizada.html"
+              >Empezar mi pedido</a
+            >
           </div>
         </div>
       </section>
@@ -311,42 +366,45 @@
         <div class="contenedor faq">
           <div class="seccion__cabecera">
             <p class="seccion__numero mono">04 · Preguntas frecuentes</p>
-            <h2 id="faq-titulo">
-              Lo que más nos <em class="resalte">consultan.</em>
-            </h2>
+            <h2 id="faq-titulo">Lo que más nos consultan.</h2>
           </div>
           <div class="faq__lista">
             <details>
               <summary>¿Qué materiales usan?</summary>
               <p>
-                Trabajamos con PLA y PETG. Elegimos según la pieza y para qué la vas a usar.
+                Trabajamos con PLA y PETG. Elegimos según la pieza y para qué la
+                vas a usar.
               </p>
             </details>
             <details>
               <summary>¿Cómo puedo pedir una impresión personalizada?</summary>
               <p>
-                En <a href="impresion-personalizada.html">el formulario</a> subís una imagen, foto o
-                boceto de tu idea, o tu archivo 3D si ya lo tenés. Contanos qué
-                necesitás y te mandamos la cotización.
+                En
+                <a href="impresion-personalizada.html">el formulario</a> subís
+                una imagen, foto o boceto de tu idea, o tu archivo 3D si ya lo
+                tenés. Contanos qué necesitás y te mandamos la cotización.
               </p>
             </details>
             <details>
               <summary>¿Cómo recibo mi pedido?</summary>
               <p>
-                Podés retirarlo en Núñez, coordinando antes, o te lo mandamos por motomensajería.
+                Podés retirarlo en Núñez, coordinando antes, o te lo mandamos
+                por motomensajería.
               </p>
             </details>
             <details>
               <summary>¿Cuánto cuesta el envío?</summary>
               <p>
                 Depende de la dirección de entrega y de la disponibilidad de la
-                motomensajería. Te pasamos el costo antes de confirmar el pedido.
+                motomensajería. Te pasamos el costo antes de confirmar el
+                pedido.
               </p>
             </details>
             <details>
               <summary>¿Cuánto demora una impresión?</summary>
               <p>
-                Depende del tamaño, la complejidad y la cantidad de piezas. Te damos un tiempo estimado cuando vemos el pedido.
+                Depende del tamaño, la complejidad y la cantidad de piezas. Te
+                damos un tiempo estimado cuando vemos el pedido.
               </p>
             </details>
             <details>
@@ -355,15 +413,13 @@
             </details>
             <details>
               <summary>¿Cómo puedo pagar?</summary>
-              <p>
-                Lo coordinamos por WhatsApp antes de confirmar el pedido.
-              </p>
+              <p>Lo coordinamos por WhatsApp antes de confirmar el pedido.</p>
             </details>
             <details>
               <summary>¿Puedo enviar un archivo que no sea STL?</summary>
               <p>
-                Sí. El formulario acepta STL, OBJ, 3MF y STEP, hasta 25 MB. Si tenés
-                otro formato,
+                Sí. El formulario acepta STL, OBJ, 3MF y STEP, hasta 25 MB. Si
+                tenés otro formato,
                 <a
                   href="https://wa.me/5491164254177"
                   data-link="whatsapp"
@@ -386,9 +442,7 @@
         <div class="contenedor">
           <div class="seccion__cabecera">
             <p class="seccion__numero mono">05 · Contacto</p>
-            <h2 id="contacto-titulo">
-              ¿Tenés <em class="resalte">una consulta?</em>
-            </h2>
+            <h2 id="contacto-titulo">¿Tenés una consulta?</h2>
             <p class="seccion__bajada">
               Escribinos por donde te quede más cómodo.
             </p>
@@ -463,7 +517,7 @@
               <p class="seccion__numero mono">Hablemos</p>
               <h2 id="pie-titulo">
                 Dejanos tu correo.
-                <em class="resalte">Te escribimos nosotros.</em>
+                <br />Te escribimos nosotros.
               </h2>
               <p class="pie__bajada">
                 Contanos qué querés imprimir y te respondemos por correo. Si
@@ -563,20 +617,59 @@
             >
               <defs>
                 <linearGradient id="pieColorA" x1="0" x2="1">
-                  <stop offset=".1" stop-color="#ff5a1f" />
-                  <stop offset=".9" stop-color="#ffb37a" />
+                  <stop offset=".1" stop-color="#ee4129" />
+                  <stop offset=".9" stop-color="#f4664f" />
                 </linearGradient>
-                <pattern id="pieCapasA" width="12" height="6" patternUnits="userSpaceOnUse">
-                  <rect y="4.8" width="12" height="1.2" fill="rgba(10,10,11,.28)" />
+                <pattern
+                  id="pieCapasA"
+                  width="12"
+                  height="6"
+                  patternUnits="userSpaceOnUse"
+                >
+                  <rect
+                    y="4.8"
+                    width="12"
+                    height="1.2"
+                    fill="rgba(10,10,11,.28)"
+                  />
                 </pattern>
                 <clipPath id="pieCorteA">
                   <rect class="pie__corte" width="1200" y="28" height="224" />
                 </clipPath>
               </defs>
-              <text class="pie__letras pie__letras--base" x="600" y="252" font-size="304" textLength="1184" lengthAdjust="spacingAndGlyphs">RASHO</text>
+              <text
+                class="pie__letras pie__letras--base"
+                x="600"
+                y="252"
+                font-size="304"
+                textLength="1184"
+                lengthAdjust="spacingAndGlyphs"
+              >
+                RASHO
+              </text>
               <g clip-path="url(#pieCorteA)">
-                <text class="pie__letras" x="600" y="252" font-size="304" textLength="1184" lengthAdjust="spacingAndGlyphs" fill="url(#pieColorA)">RASHO</text>
-                <text class="pie__letras" x="600" y="252" font-size="304" textLength="1184" lengthAdjust="spacingAndGlyphs" fill="url(#pieCapasA)">RASHO</text>
+                <text
+                  class="pie__letras"
+                  x="600"
+                  y="252"
+                  font-size="304"
+                  textLength="1184"
+                  lengthAdjust="spacingAndGlyphs"
+                  fill="url(#pieColorA)"
+                >
+                  RASHO
+                </text>
+                <text
+                  class="pie__letras"
+                  x="600"
+                  y="252"
+                  font-size="304"
+                  textLength="1184"
+                  lengthAdjust="spacingAndGlyphs"
+                  fill="url(#pieCapasA)"
+                >
+                  RASHO
+                </text>
               </g>
               <rect class="pie__nivel" width="1200" height="2" y="28" />
               <g class="pie__cabezal">
@@ -595,28 +688,80 @@
             >
               <defs>
                 <linearGradient id="pieColorB" x1="0" x2="1">
-                  <stop offset=".1" stop-color="#ff5a1f" />
-                  <stop offset=".9" stop-color="#ffb37a" />
+                  <stop offset=".1" stop-color="#ee4129" />
+                  <stop offset=".9" stop-color="#f4664f" />
                 </linearGradient>
-                <pattern id="pieCapasB" width="12" height="6" patternUnits="userSpaceOnUse">
-                  <rect y="4.8" width="12" height="1.2" fill="rgba(10,10,11,.28)" />
+                <pattern
+                  id="pieCapasB"
+                  width="12"
+                  height="6"
+                  patternUnits="userSpaceOnUse"
+                >
+                  <rect
+                    y="4.8"
+                    width="12"
+                    height="1.2"
+                    fill="rgba(10,10,11,.28)"
+                  />
                 </pattern>
                 <clipPath id="pieCorteB">
                   <rect class="pie__corte" width="600" y="20" height="376" />
                 </clipPath>
               </defs>
               <g class="pie__letras pie__letras--base" font-size="240">
-                <text x="300" y="194" textLength="584" lengthAdjust="spacingAndGlyphs">RASHO</text>
-                <text x="300" y="396" textLength="584" lengthAdjust="spacingAndGlyphs">PRINTS</text>
+                <text
+                  x="300"
+                  y="194"
+                  textLength="584"
+                  lengthAdjust="spacingAndGlyphs"
+                >
+                  RASHO
+                </text>
+                <text
+                  x="300"
+                  y="396"
+                  textLength="584"
+                  lengthAdjust="spacingAndGlyphs"
+                >
+                  PRINTS
+                </text>
               </g>
               <g clip-path="url(#pieCorteB)">
                 <g class="pie__letras" font-size="240" fill="url(#pieColorB)">
-                  <text x="300" y="194" textLength="584" lengthAdjust="spacingAndGlyphs">RASHO</text>
-                  <text x="300" y="396" textLength="584" lengthAdjust="spacingAndGlyphs">PRINTS</text>
+                  <text
+                    x="300"
+                    y="194"
+                    textLength="584"
+                    lengthAdjust="spacingAndGlyphs"
+                  >
+                    RASHO
+                  </text>
+                  <text
+                    x="300"
+                    y="396"
+                    textLength="584"
+                    lengthAdjust="spacingAndGlyphs"
+                  >
+                    PRINTS
+                  </text>
                 </g>
                 <g class="pie__letras" font-size="240" fill="url(#pieCapasB)">
-                  <text x="300" y="194" textLength="584" lengthAdjust="spacingAndGlyphs">RASHO</text>
-                  <text x="300" y="396" textLength="584" lengthAdjust="spacingAndGlyphs">PRINTS</text>
+                  <text
+                    x="300"
+                    y="194"
+                    textLength="584"
+                    lengthAdjust="spacingAndGlyphs"
+                  >
+                    RASHO
+                  </text>
+                  <text
+                    x="300"
+                    y="396"
+                    textLength="584"
+                    lengthAdjust="spacingAndGlyphs"
+                  >
+                    PRINTS
+                  </text>
                 </g>
               </g>
               <rect class="pie__nivel" width="600" height="2" y="20" />
