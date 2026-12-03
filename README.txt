@@ -55,7 +55,7 @@ el mensaje va dirigido al número del negocio.
 CÓMO AGREGAR TUS FOTOS EN SERVICIOS
 -----------------------------------
 Guardá las fotos en img/trabajos/ con estos nombres y aparecen solas:
-llaveros.webp, piezas.webp y prototipos.webp (800 x 500 px).
+llaveros.webp, piezas.webp, prototipos.webp y maquetas.webp (800 x 500 px).
 Mientras falte una, su tarjeta muestra "Foto pendiente": no publiques la web así.
 La barra y el pie se repiten en las 4 páginas: si cambiás uno, cambiá todos.
 
@@ -65,7 +65,8 @@ CÓMO RECIBIR LOS CORREOS DEL PIE DE PÁGINA
 Cada correo que dejan en el pie se guarda en Vercel: Storage > tu Blob > carpeta
 "contactos". Esa carpeta no se borra sola.
 Para que además te llegue un aviso a rashoprints@gmail.com:
-1. Creá una cuenta gratis en https://resend.com con rashoprints@gmail.com.
+1. Creá una cuenta gratis en https://resend.com con rashoprints@gmail.com
+   (tiene que ser esa casilla: sin dominio propio, Resend solo envía al dueño de la cuenta).
 2. Creá una API key.
 3. En Vercel: Settings > Environment Variables, agregá RESEND_API_KEY con esa clave.
 4. Volvé a publicar la web. Para responder, contestá el correo que te llega.
